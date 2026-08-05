@@ -1,0 +1,121 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Nunito:wght@600;700;800;900&display=swap');
+
+:root {
+  --primary: #E07A5F;
+  --primary-hover: #D0694E;
+  --secondary: #3D5A80;
+  --secondary-hover: #2B4263;
+  --surface-base: #FEFAE0;
+  --surface-card: #FAF9F6;
+  --text-main: #293241;
+  --text-muted: #5C677D;
+  --border-subtle: #E2E8F0;
+  --shadow-soft: 0 10px 30px -5px rgba(61, 90, 128, 0.08);
+  --shadow-glow: 0 12px 24px -6px rgba(224, 122, 95, 0.3);
+}
+
+body {
+  font-family: 'Figtree', system-ui, -apple-system, sans-serif;
+  background-color: var(--surface-base);
+  color: var(--text-main);
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: 'Nunito', 'Figtree', sans-serif;
+}
+
+/* Accent checkbox inputs */
+input[type="checkbox"], input[type="radio"] {
+  accent-color: #E07A5F;
+}
+
+/* Polished Button Effects */
+.btn-primary-polished {
+  background-color: #E07A5F;
+  color: #ffffff;
+  font-weight: 800;
+  box-shadow: 0 8px 20px -4px rgba(224, 122, 95, 0.35);
+  transition: transform 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-primary-polished:hover {
+  background-color: #D0694E;
+  transform: scale(1.02);
+  box-shadow: 0 12px 24px -4px rgba(224, 122, 95, 0.45);
+}
+
+.btn-primary-polished:active {
+  transform: scale(0.96);
+}
+
+.btn-secondary-polished {
+  background-color: #3D5A80;
+  color: #ffffff;
+  font-weight: 800;
+  box-shadow: 0 6px 16px -4px rgba(61, 90, 128, 0.3);
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.btn-secondary-polished:hover {
+  background-color: #2B4263;
+  transform: scale(1.02);
+}
+
+.btn-secondary-polished:active {
+  transform: scale(0.96);
+}
+
+/* Dynamic Species Accent Tokens */
+[data-category="perro"] {
+  --species-accent: #E07A5F;
+  --species-bg-light: #FDF0ED;
+  --species-border: #F4A261;
+  --species-badge-text: #B84227;
+}
+
+[data-category="gato"] {
+  --species-accent: #6C5CE7;
+  --species-bg-light: #F3E8FF;
+  --species-border: #A855F7;
+  --species-badge-text: #582C83;
+}
+
+[data-category="otro"] {
+  --species-accent: #52B788;
+  --species-bg-light: #E8F5E9;
+  --species-border: #74C69D;
+  --species-badge-text: #1B4332;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FEFAE0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+@keyframes pulse-heart {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.25); }
+}
+
+.animate-pulse-heart {
+  animation: pulse-heart 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+
